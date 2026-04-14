@@ -36,8 +36,8 @@ const Navbar = () => {
               <Building2 className="h-6 w-6 text-white" />
             </div>
             <div className="flex flex-col">
-              <span className="text-lg font-bold text-gray-900">Urban Forge</span>
-              <span className="text-xs text-blue-600 font-semibold tracking-wider">INFRA</span>
+              <span className="text-base font-bold text-gray-900">Urban Forge</span>
+              <span className="text-xs text-blue-600 font-semibold tracking-wide">Infra PVT Ltd</span>
             </div>
           </Link>
 
